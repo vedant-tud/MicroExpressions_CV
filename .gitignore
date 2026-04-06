@@ -1,0 +1,77 @@
+# Python environments
+.venv/
+.venv_medusa/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*desktop.ini
+
+# Environment
+.env
+.env.local
+
+# Data & Cache
+data/*
+casme_processed/
+casme_raft_processed*/*
+.cache/*
+.torch/
+
+# Experiment artifacts (not needed for inference)
+saved_dual_cnn/*
+balanced_3perlabel_seed20260404_7exp/*
+balanced_3perlabel_seed20260404_7exp.zip
+flow_test/*
+Map\ per\ experiment/*
+medusa_v2/*
+EXPERIMENTS/*
+
+# Training artifacts
+*.zip
+*.tar.gz
+*.tar
+environment.yml
+baseline_mer.ipynb
+best_baseline_subj1.pth
+best_baseline_subj2.pth
+best_baseline_subj3.pth
+quick_test.pth
+sample_log.csv
+train_dual_cnn.py
+train_kfold.py
+medusa_plotter.py
+plot_cm.py
+exp02_architecture.html
+readme.md
+
+# Test outputs & logs
+*.log
+*.csv
+runs/
+logs/
+results/
+
+# Large model files (keep necessary checkpoints via !important pattern below)
+*.pth
+
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# System
+.medusa_v2.zip
+medusa_v2.zip
+.ds_store.DS_Store
